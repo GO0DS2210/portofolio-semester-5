@@ -1,0 +1,54 @@
+:root {
+  /* Palette — Mineral Drafting Paper + Deep Technical Cobalt (60-30-10) */
+  --bg-canvas: #f3f5f7;
+  --bg-surface: #ffffff;
+  --bg-subtle: #e9eef3;
+  --bg-code: #f0f3f6;
+
+  --ink-primary: #101820;
+  --ink-secondary: #3e4c59;
+  --ink-muted: #52606d;
+
+  --border-hairline: #d6dce3;
+  --border-strong: #9fb0c0;
+
+  --accent-primary: #0d47a1;
+  --accent-hover: #08306b;
+  --accent-tint: #eef4fc;
+  --accent-border: #bfd4f2;
+
+  /* Semantic Status (strictly for analytics, QA & CRM states) */
+  --status-critical-ink: #b42318;
+  --status-critical-bg: #fef3f2;
+  --status-critical-border: #fecdca;
+
+  --status-warning-ink: #92400e;
+  --status-warning-bg: #fffbeb;
+  --status-warning-border: #fde68a;
+
+  --status-safe-ink: #065f46;
+  --status-safe-bg: #ecfdf5;
+  --status-safe-border: #a7f3d0;
+
+  /* Typography */
+  --font-display: 'Archivo', system-ui, -apple-system, sans-serif;
+  --font-body: 'Hanken Grotesk', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Spacing & Shape Hierarchy */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+
+  --shadow-sheet: 0 1px 2px rgba(16, 24, 32, 0.05);
+  --shadow-elevated: 0 8px 24px rgba(16, 24, 32, 0.08);
+}
