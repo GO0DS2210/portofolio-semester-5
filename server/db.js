@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { DatabaseSync } from 'node:sqlite';
 import { STUDENT_PROFILE_DEFAULTS } from './data/verifiedEvidence.js';
@@ -12,8 +13,10 @@ import { STUDENT_PROFILE_DEFAULTS } from './data/verifiedEvidence.js';
  * @returns {DatabaseSync}
  */
 export function initDatabase(dbFilePath) {
-  const targetPath =
-    dbFilePath || path.resolve(process.cwd(), 'data', 'kp_launchpad.sqlite');
+  const defaultDir = process.env.VERCEL
+    ? os.tmpdir()
+    : path.resolve(process.cwd(), 'data');
+  const targetPath = dbFilePath || path.join(defaultDir, 'kp_launchpad.sqlite');
 
   if (targetPath !== ':memory:') {
     fs.mkdirSync(path.dirname(targetPath), { recursive: true });

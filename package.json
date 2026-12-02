@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
   "description": "Portofolio Teknikal, Flagship App RPL + Applied AI (StokCerdas Banyumas), CV ATS, dan KP Command Center — Bagus Adri Nur Faizin (TI UMP)",
   "scripts": {
     "dev": "concurrently -k -n API,WEB \"node server/index.js\" \"vite\"",

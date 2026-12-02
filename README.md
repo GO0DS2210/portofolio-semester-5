@@ -41,3 +41,17 @@ Untuk menjalankan skrip load testing Grafana `k6` (pastikan `k6` terpasang dan s
 ```bash
 k6 run tests/k6-load.js
 ```
+
+## Deploy ke Hosting Gratis (Vercel / Render)
+
+Repositori ini sudah dilengkapi konfigurasi siap deploy untuk **Vercel** (`vercel.json` + `api/index.js`) dan **Render** (`render.yaml`):
+
+1. **Vercel (Gratis, Node 24 Serverless + Static CDN):**
+   - Buka [vercel.com/new](https://vercel.com/new), login dengan akun GitHub Anda, lalu pilih repositori `GO0DS2210/portofolio-semester-5`.
+   - Klik **Deploy** (tidak perlu mengubah Build Command maupun Output Directory — sudah diatur di `vercel.json`).
+   - *Catatan serverless:* Pada lingkungan Vercel, basis data `node:sqlite` otomatis disimpan di `/tmp` yang bersifat sementara antar-*cold start*.
+
+2. **Render (Gratis, Full Node.js Web Service):**
+   - Buka [dashboard.render.com](https://dashboard.render.com) -> **New +** -> **Blueprint** (atau **Web Service**) dan sambungkan repositori `GO0DS2210/portofolio-semester-5`.
+   - Render otomatis membaca `render.yaml` (`npm install && npm run build`, start `npm start`, Node `24.19.0`).
+
